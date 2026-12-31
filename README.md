@@ -4,6 +4,8 @@ A responsive landing page for a fictional chai house, built with HTML, CSS and J
 
 **Live:** https://chai-theory-blond.vercel.app
 
+![Chai Theory on a desktop and a phone](docs/screenshot.png)
+
 ## What's in it
 
 - Mobile-first layout using Flexbox and Grid
@@ -16,12 +18,6 @@ The contact form is a demo and does not send messages. The address, hours and em
 ## Lighthouse
 
 Measured on the live site: Performance 97, Accessibility 100, Best Practices 100, SEO 100.
-
-## Redesign
-
-The first version used large cards and decorative art. The redesign moves hours and address to the top and turns the menu into a price list.
-
-![Phone view before and after the redesign](docs/before-after.png)
 
 ## Run it locally
 
