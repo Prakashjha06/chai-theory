@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chai Theory | Small-batch chai, brewed slow</title>
+  <meta name="description" content="Chai Theory is a neighbourhood chai house serving masala, ginger and saffron chai, brewed fresh to order, with snacks to dunk.">
+  <meta name="theme-color" content="#fbf7f1">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Collapse the mobile menu before first paint so the page does not jump; undo if the script fails. -->
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="script.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="logo" href="#top">Chai<span>Theory</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#visit">Hours and address</a></li>
+        <li><a href="#story">Our theory</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div>
+          <h1 id="hero-title">Chai brewed to order, served in clay kulhads.</h1>
+          <p class="lead">Chai Theory is a neighbourhood chai house. Whole spices are crushed each morning and boiled with Assam leaves and full-cream milk.</p>
+          <a class="button" href="#menu">See the menu</a>
+        </div>
+        <dl class="visit" id="visit">
+          <div><dt>Hours</dt><dd>Every day, 7 am to 11 pm</dd></div>
+          <div><dt>Address</dt><dd>12 Sample Lane, Your City</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <h2 id="menu-title">Menu</h2>
+        <p class="section-intro">Prices include taxes.</p>
+        <div class="menu-groups">
+          <div>
+            <h3>Chai</h3>
+            <ul class="price-list">
+              <li>
+                <div class="item-head"><h4>Masala Chai</h4><p class="price">₹40</p></div>
+                <p>Cardamom, cinnamon, clove and black pepper.</p>
+              </li>
+              <li>
+                <div class="item-head"><h4>Adrak Chai</h4><p class="price">₹40</p></div>
+                <p>Fresh ginger, pounded to order. Good for rainy days.</p>
+              </li>
+              <li>
+                <div class="item-head"><h4>Kesar Chai</h4><p class="price">₹90</p></div>
+                <p>Saffron-steeped milk and a little crushed pistachio.</p>
+              </li>
+              <li>
+                <div class="item-head"><h4>Iced Lemon Chai</h4><p class="price">₹70</p></div>
+                <p>Black tea, lemon, mint and jaggery over ice.</p>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3>Snacks</h3>
+            <ul class="price-list">
+              <li>
+                <div class="item-head"><h4>Bun Maska</h4><p class="price">₹60</p></div>
+                <p>Soft bun, too much butter. Made for dunking.</p>
+              </li>
+              <li>
+                <div class="item-head"><h4>Samosa, two</h4><p class="price">₹50</p></div>
+                <p>Spiced potato and peas, with tamarind chutney.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="story" aria-labelledby="story-title">
+      <div class="container split">
+        <h2 id="story-title">Our theory</h2>
+        <ol class="steps">
+          <li><h3>Crush</h3><p>Spices are ground the same morning. Yesterday's masala stays in yesterday.</p></li>
+          <li><h3>Boil</h3><p>Water, spice and leaf first. Milk joins only when the colour is deep.</p></li>
+          <li><h3>Pull</h3><p>Poured from a height, twice, for body and a little froth.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container split">
+        <div>
+          <h2 id="contact-title">Contact us</h2>
+          <p>Ask about bulk orders, office chai or anything else.</p>
+          <dl class="details">
+            <dt>Hours</dt><dd>Every day, 7 am to 11 pm</dd>
+            <dt>Find us</dt><dd>12 Sample Lane, Your City</dd>
+            <dt>Email</dt><dd><a href="mailto:hello@example.com">hello@example.com</a></dd>
+          </dl>
+        </div>
+
+        <!-- Set data-endpoint to a form service URL to deliver messages. -->
+        <form class="contact-form" id="contact-form" data-endpoint="" method="post">
+          <p class="hint">This is a demo form: messages are not sent. All fields are required.</p>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+            <p class="error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+            <p class="error" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required minlength="10" aria-describedby="message-error"></textarea>
+            <p class="error" id="message-error"></p>
+          </div>
+          <button class="button" type="submit">Send message</button>
+          <p class="form-status" role="status"></p>
+          <noscript><p>This form needs JavaScript. Please email us instead.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="logo">Chai<span>Theory</span></p>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <p><small>© 2026 Chai Theory. A demo site; the café is fictional.</small></p>
+    </div>
+  </footer>
+
+</body>
+</html>
